@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hazel Öttl: games, software and AI</title>
+<meta name="description" content="Hazel Öttl studies Games Engineering at TU Munich, develops software at Siemens and makes games.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 45 45'%3E%3Crect width='45' height='45' rx='9' fill='%23ffc93c'/%3E%3Cpath fill='%2323263a' d='M12 39h23c1-13-1-24-13-28l-2-5-4 4-3-3-1 6c-3 4-5 9-7 14l3 5 4-1 6-5c2 0 4-1 5-2 0 6-9 7-11 15z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header><a class="name" href="index.html">Hazel Öttl</a><nav><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a><a class="lang" href="de/index.html" lang="de" hreflang="de">Deutsch</a></nav></header>
+<main>
+<div class="hero">
+<div><h1>Hazel Öttl</h1><p>I study Games Engineering at TU Munich, build software with language models at Siemens, and make games.</p><p>I also play chess. Your turn: move the knight and visit every square once.</p></div>
+<div><div class="board" id="board" role="group" aria-label="Knight puzzle" data-count="{n} of 64 squares" data-stuck="Stuck after {n} squares" data-won="All 64 squares. Well played!" data-here="the knight is here" data-can="move here" data-seen="visited"></div>
+<div class="play"><p id="status" role="status"></p><span><button type="button" id="undo">Undo</button> <button type="button" id="reset">Start over</button></span></div></div>
+</div>
+<section id="projects"><h2>Projects</h2>
+<div class="lead"><img src="roadle.webp" width="1420" height="800" alt="A Roadle junction seen from above: cars, a bus and a train passing a level crossing in a wintry town."><div><h3>Roadle</h3><p>A daily puzzle about traffic. Every day brings a new junction: place signs, lights and roundabouts, test them in the rush hour, and keep the city moving on a budget. It runs in the browser, and the traffic simulation is written in plain JavaScript.</p><p><a href="https://github.com/pxlar7i/Roadle">See the code on GitHub</a></p></div></div>
+<div class="more">
+<div class="item"><h3>A virtual supermarket for older adults</h3><p>My bachelor’s thesis: how to design interaction in virtual reality so that it works for older people and helps them take part in social life.</p></div>
+<div class="item"><h3>Game jams</h3><p>I have taken part in several. In 2023 I led a team of three to second place overall and two category wins.</p></div>
+<div class="item"><h3>Inventory in augmented reality</h3><p>A mobile inventory system built with ARKit, written as a school research paper together with TUM’s chair for medical informatics and augmented reality.</p></div>
+</div></section>
+<section id="background"><h2>Background</h2>
+<dl class="time">
+<dt>Since August 2025</dt><dd><b>Working student at Siemens, Munich</b>Application development, with a focus on connecting language models to company knowledge (retrieval-augmented generation).</dd>
+<dt>Since October 2020</dt><dd><b>Informatics: Games Engineering, TU Munich</b>Computer graphics, game engines and AI for games.</dd>
+<dt>2018 to 2020</dt><dd><b>TUMKolleg, Garching</b>A selective school programme with university courses and research projects at TUM.</dd>
+</dl>
+<div class="about"><p>Working on automation got me interested in AI safety and ethics, and in what these systems change for the people around them.</p><p>I mostly write Java, C# and Swift, also Python and C, and build with Unity, Godot and ARKit. I speak German and Russian natively, plus English and French.</p></div></section>
+<section id="contact"><h2>Contact</h2><a class="mail" href="mailto:oettlhazel@gmail.com">oettlhazel@gmail.com</a><p>Write to me about games, AI safety or a project.</p></section>
+</main>
+<script src="knight.js"></script>
+<footer><span>Hazel Öttl, 2026</span><span><a href="legal-notice.html">Legal notice</a> &nbsp; <a href="privacy.html">Privacy</a></span></footer>
+</div>
+</body>
+</html>
